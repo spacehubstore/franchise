@@ -2,7 +2,7 @@
 // Романенкова, документ LinkedIn 21.11.2026); Шарджа и Таллин – прорабатываются (CMO 22.11.2026).
 export const CONTACTS = {
   whatsapp: { label: "+90 507 930 4218", url: "https://wa.me/905079304218" },
-  line: { label: "LINE", url: "https://line.me/ti/p/HuEU2cEx-j" },
+  line: { label: "LINE", url: "https://line.me/ti/p/H27JPmLutv" },
 };
 
 // Соцсети в подвале (CMO 24.11.2026): Instagram франшизы и страница компании в LinkedIn.
