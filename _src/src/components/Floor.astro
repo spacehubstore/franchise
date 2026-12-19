@@ -9,7 +9,7 @@
 const items = [
   // заголовки – CMO 22.11.2026; «up to 4–5×» (заголовок и плашка сцены 1) – кейсы лендинга: Шарджа 4,8× (ставки модели Романенкова 24.09), Бангкок ~4,6× (F-1783)
   { t: "Same space, up to 4–5× the income", d: "Small units rent for more per m² than one tenant leasing the whole floor" },
-  { t: "Up to 80% more space to rent", d: "Where the ceiling allows, a loft tier of smaller units goes above the main ones" },
+  { t: "Up to 80% more space to rent", d: "Where the ceiling allows, a second tier of full-height units goes on top of the first" },
   { t: "No staff on site", d: "Customers book, pay and open their unit in the app 24/7. Every facility is equipped with CCTV cameras" },
   { t: "Steady cash flow every month", d: "Dozens of tenants pay monthly. If one leaves, income dips by a few percent" },
 ];
@@ -55,7 +55,7 @@ const t = useT(lang);
       <div class="vis sc s2" data-vis="1">
         <div class="fr"><video src={V("s2")} poster={F("s2").a} muted playsinline preload="metadata"></video></div>
         <div class="cap cap--static">
-          <div class="cap__a"><small>{t("Loft tier")}</small><b>{t("+80% area")}</b><span>{t("from the same space, above the units")}</span></div>
+          <div class="cap__a"><small>{t("Second tier")}</small><b>{t("+80% area")}</b><span>{t("from the same space, above the units")}</span></div>
         </div>
       </div>
 
@@ -360,6 +360,8 @@ const t = useT(lang);
 
   /* 3: приложение открывает бокс */
   .fr--s3 { width: 74%; margin-left: 30%; margin-top: 8%; }
+  /* сцены 1 и 2 меньше, ниже плашки (CMO 19.12.2026: ролик заслонялся плашкой сверху) */
+  .s1 .fr, .s2 .fr { width: 80%; margin-top: 14%; }
   .phone { position: absolute; left: 3%; bottom: 5%; width: 25%; }
   .phone img { width: 100%; filter: drop-shadow(0 20px 30px rgba(0,0,0,.12)); }
   /* ползунок «Open» поверх нарисованного в телефоне (Figma inc-phone: дорожка x 52–549, y 977–1088 из 600×1225) */
@@ -429,6 +431,7 @@ const t = useT(lang);
     .cap { display: none; }
     .cap > div { padding: 8px 12px; } .cap b { font-size: 17px; line-height: 20px; } .cap span { font-size: 11px; line-height: 14px; }
     .foot { bottom: 8px; font-size: 11px; }
+    .acc__it > .s1 .fr, .acc__it > .s2 .fr { width: 88%; margin-top: 0; }
     .acc__it > .s4 { padding: 16px 10px 24px; }
     .acc__it > .s4 .foot { position: static; margin-top: 10px; }
     .ln__lab span { font-size: 15px; } .ln__lab b { font-size: 11px; }
